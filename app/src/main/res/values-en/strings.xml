@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CMU_8230289_8230125_8230178</string>
+
+    <!-- Navigation Tabs -->
+    <string name="nav_home">Home</string>
+    <string name="nav_collection">Collection</string>
+    <string name="nav_observation">Observation</string>
+    <string name="nav_social">Social</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Home Screen -->
+    <string name="home_ready_to_observe">Ready to observe?</string>
+    <string name="home_card_desc">Register a new species in nature or explore sighting hotspots in your area.</string>
+    <string name="home_register">Register</string>
+    <string name="home_view_map">View Map</string>
+    <string name="home_your_progress">Your Progress</string>
+    <string name="home_species_seen">Species Seen</string>
+    <string name="home_days_streak">Days Streak</string>
+    <string name="home_hot_alert">Hot Alert Nearby! 🚨</string>
+    <string name="home_view_in_feed">View in feed</string>
+    <string name="days">days</string>
+
+    <!-- Observation Screen -->
+    <string name="obs_title">Field Observation</string>
+    <string name="obs_subtitle">Hotspot map and sighting records</string>
+    <string name="obs_card_title">Spotted an interesting bird?</string>
+    <string name="obs_card_desc">Add species details and location to share with the community.</string>
+    <string name="obs_register_new">Register New Sighting</string>
+    <string name="obs_map_title">Sightings Map</string>
+    <string name="obs_map_preview">Sightings map preview</string>
+    <string name="dialog_register_title">Register Sighting</string>
+    <string name="dialog_register_subtitle">Enter details of your sighting and add a photo.</string>
+    <string name="dialog_add_photo">Add Photo</string>
+    <string name="dialog_change_photo">Change</string>
+    <string name="dialog_photo_source_title">Select Photo Source</string>
+    <string name="dialog_take_photo">Take Photo (Camera)</string>
+    <string name="dialog_choose_gallery">Choose from Gallery</string>
+    <string name="field_name">Name</string>
+    <string name="field_scientific_name">Species Name</string>
+    <string name="field_bird_type">Bird Type</string>
+    <string name="field_location">Sighting Location</string>
+    <string name="field_location_placeholder">E.g.: City Park, Porto</string>
+    <string name="field_comments">Comments / Notes</string>
+    <string name="field_comments_placeholder">Add information about the sighting…</string>
+    <string name="btn_save_record">Save Record</string>
+    <string name="btn_cancel">Cancel</string>
+
+    <!-- Auth Screens -->
+    <string name="welcome_title">BirdSpotter</string>
+    <string name="welcome_subtitle">Discover, register, and share your bird sightings with the community.</string>
+    <string name="welcome_login">Sign In</string>
+    <string name="welcome_register">Create Account</string>
+    <string name="login_title">BirdSpotter - Sign In</string>
+    <string name="login_email">Email</string>
+    <string name="login_password">Password</string>
+    <string name="login_forgot_password">Forgot password?</string>
+    <string name="login_no_account">Don\'t have an account? Create account</string>
+    <string name="register_title">BirdSpotter - Sign Up</string>
+    <string name="register_name">Username</string>
+    <string name="register_has_account">Already have an account? Sign In</string>
+    <string name="forgot_password_title">Recover Password</string>
+    <string name="forgot_password_desc">Enter your email to receive a recovery link.</string>
+    <string name="forgot_password_send">Send Email</string>
+    <string name="forgot_password_back">Back to Sign In</string>
+
+    <!-- Collection Screen -->
+    <string name="collection_title">Bird Collection</string>
+    <string name="collection_search_placeholder">Search by name or species…</string>
+    <string name="collection_all">All</string>
+    <string name="collection_discovered">Discovered</string>
+    <string name="collection_not_discovered">Not Discovered</string>
+    <string name="collection_favorites">Favorites</string>
+    <string name="bird_details_region">Region:</string>
+    <string name="bird_details_type">Type:</string>
+    <string name="bird_details_sightings">Sightings:</string>
+    <string name="bird_details_description">Description</string>
+    <string name="bird_details_close">Close</string>
+    <string name="filter_sheet_title">Filter by Region and Type</string>
+    <string name="filter_region_label">Region</string>
+    <string name="filter_all_regions">All Regions</string>
+    <string name="filter_type_label">Bird Type</string>
+    <string name="filter_all_types">All Types</string>
+    <string name="btn_apply_filters">Apply Filters</string>
+
+    <!-- Profile Screen -->
+    <string name="profile_title">Profile</string>
+    <string name="profile_my_account">My account</string>
+    <string name="profile_edit">Edit Profile</string>
+    <string name="profile_map">My Sightings Map</string>
+    <string name="profile_stats">Statistics</string>
+    <string name="profile_language">App Language</string>
+    <string name="profile_logout">Sign Out</string>
+    <string name="profile_delete_account">Delete My Account</string>
+    <string name="dialog_language_title">Select Language</string>
+    <string name="lang_portuguese">Portuguese 🇵🇹</string>
+    <string name="lang_english">English 🇬🇧</string>
+    <string name="dialog_delete_title">Delete Account</string>
+    <string name="dialog_delete_desc">Are you sure you want to permanently delete your account? This action cannot be undone.</string>
+    <string name="btn_delete">Delete</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_back">Back</string>
+    <string name="loading">Loading…</string>
+    <string name="user_default">User</string>
+    <string name="account_default">BirdSpotter Account</string>
+    <string name="edit_profile_title">Edit Profile</string>
+    <string name="label_bio">Bio / Description</string>
+    <string name="change_password_title">Change Password</string>
+    <string name="new_password">New Password</string>
+    <string name="map_my_sightings_title">My Sightings Map</string>
+    <string name="stats_title">Observer Statistics</string>
+    <string name="stats_total_obs">Total Sightings</string>
+    <string name="stats_discovered">Discovered Species</string>
+    <string name="stats_streak">Days Streak</string>
+    <string name="profile_theme">App Theme</string>
+    <string name="dialog_theme_title">Select Theme</string>
+    <string name="theme_light">Light Mode</string>
+    <string name="theme_dark">Dark Mode</string>
+
+    <!-- Social Screen -->
+    <string name="social_feed">Feed</string>
+    <string name="social_friends">Friends</string>
+    <string name="social_rankings">Rankings</string>
+    <string name="social_feed_empty">No recent sightings in feed.</string>
+    <string name="social_add_friend">Add Friend</string>
+    <string name="social_my_friends">My Friends</string>
+    <string name="social_groups">Groups</string>
+    <string name="social_create_group">Create Group</string>
+    <string name="social_rankings_title">General Leaderboard</string>
+    <string name="social_rank_position">Position</string>
+    <string name="feed_general">General</string>
+    <string name="feed_region">Region</string>
+    <string name="feed_title_all">Latest General Sightings</string>
+    <string name="feed_title_region">Sightings in Area (&lt; 1km)</string>
+    <string name="feed_title_favorites">Sightings of Favorite Birds</string>
+    <string name="feed_empty_all">No sightings recorded yet.</string>
+    <string name="feed_empty_region">No sightings found near you.</string>
+    <string name="feed_empty_favorites">No sightings of your favorite birds.</string>
+    <string name="feed_general_field_record">General Field Record</string>
+    <string name="rankings_total_species">Total Species</string>
+    <string name="rankings_total_birds">Total Birds</string>
+    <string name="rankings_empty">No users found in ranking.</string>
+    <string name="species_suffix">species</string>
+    <string name="birds_suffix">birds</string>
+    <string name="requests_tab">Requests</string>
+    <string name="sent_requests_tab">Sent</string>
+    <string name="search_friends_placeholder">Search users…</string>
+    <string name="search_groups_placeholder">Search groups…</string>
+    <string name="no_friends_found">You don\'t have any friends added yet.</string>
+    <string name="no_requests_found">No pending friend requests.</string>
+    <string name="no_sent_requests_found">No sent requests.</string>
+    <string name="no_groups_found">You don\'t belong to any groups yet.</string>
+    <string name="btn_accept">Accept</string>
+    <string name="btn_reject">Reject</string>
+    <string name="btn_cancel_request">Cancel</string>
+    <string name="group_members_count">members</string>
+    <string name="btn_leave_group">Leave Group</string>
+    <string name="btn_join_group">Join Group</string>
+    <string name="add_friend_btn">Add</string>
+    <string name="social_suggestions_title">Results / Suggestions</string>
+    <string name="social_sent">Sent</string>
+    <string name="social_add">Add</string>
+    <string name="social_my_friends_count">My friends</string>
+    <string name="social_friend_subtitle_default">Friend</string>
+    <string name="social_requests_received">Received</string>
+    <string name="social_requests_sent">Sent</string>
+    <string name="social_no_requests_received">No pending received requests.</string>
+    <string name="social_sent_friend_request">Sent you a friend request</string>
+    <string name="social_no_sent_requests">No sent requests.</string>
+    <string name="social_waiting_response">Awaiting response…</string>
+    <string name="social_profile_btn">Profile</string>
+    <string name="social_remove_btn">Remove</string>
+    <string name="social_stats_label">Statistics</string>
+    <string name="social_observations_count">Observations</string>
+    <string name="groups_search_placeholder">Search groups…</string>
+    <string name="groups_create_title">Create New Group</string>
+    <string name="groups_name_label">Group Name</string>
+    <string name="groups_desc_label">Description / Meeting Point</string>
+    <string name="groups_select_friends">Select Friends:</string>
+    <string name="groups_members_label">Members</string>
+    <string name="groups_participants_label">Participants</string>
+    <string name="btn_create">Create</string>
+    <string name="btn_close">Close</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_sync_name">Sighting sync</string>
+    <string name="notif_channel_sync_desc">Lets you know when a sighting is uploaded in the background.</string>
+    <string name="notif_channel_weather_name">Daily weather</string>
+    <string name="notif_channel_weather_desc">Tells you every day whether it will rain in your area.</string>
+    <string name="notif_sync_title">Sighting registered</string>
+    <plurals name="notif_sync_text">
+        <item quantity="one">Your sighting was synced in the background.</item>
+        <item quantity="other">%d sightings were synced in the background.</item>
+    </plurals>
+    <string name="notif_rain_title">Weather today · %1$s</string>
+    <string name="notif_rain_yes">Chance of rain: %1$d%%. Take an umbrella if you are going birdwatching!</string>
+    <string name="notif_rain_no">It should not rain today (%1$d%% chance). A good day for birdwatching!</string>
+
+    <!-- Share Sighting -->
+    <string name="share_sighting_content_desc">Share sighting</string>
+    <string name="share_dialog_title">Share with %1$s</string>
+    <string name="share_action_sms">Send SMS</string>
+    <string name="share_action_call">Call</string>
+    <string name="share_message_with_place">I spotted %1$s at %2$s. Log your sightings on BirdSpotter!</string>
+    <string name="share_message_no_place">I spotted %1$s. Log your sightings on BirdSpotter!</string>
+    <string name="share_error_no_number">This contact has no phone number.</string>
+    <string name="share_error_no_app">Could not open the app.</string>
+    <string name="share_sms_sent">Message sent.</string>
+    <string name="share_sms_failed">Could not send the message.</string>
+    <string name="share_sms_permission_denied">No permission to send SMS.</string>
+</resources>

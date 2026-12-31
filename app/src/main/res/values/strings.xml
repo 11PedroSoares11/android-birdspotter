@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CMU_8230289_8230125_8230178</string>
+
+    <!-- Navigation Tabs -->
+    <string name="nav_home">Início</string>
+    <string name="nav_collection">Coleção</string>
+    <string name="nav_observation">Observação</string>
+    <string name="nav_social">Social</string>
+    <string name="nav_profile">Perfil</string>
+
+    <!-- Home Screen -->
+    <string name="home_ready_to_observe">Pronto para observar?</string>
+    <string name="home_card_desc">Regista uma nova espécie na natureza ou explora os hotspots de avistamentos na tua região.</string>
+    <string name="home_register">Registar</string>
+    <string name="home_view_map">Ver Mapa</string>
+    <string name="home_your_progress">O Teu Progresso</string>
+    <string name="home_species_seen">Espécies Vistas</string>
+    <string name="home_days_streak">Dias Seguidos</string>
+    <string name="home_hot_alert">Hot Alert Próximo! 🚨</string>
+    <string name="home_view_in_feed">Ver no feed</string>
+    <string name="days">dias</string>
+
+    <!-- Observation Screen -->
+    <string name="obs_title">Observação de Campo</string>
+    <string name="obs_subtitle">Mapa de hotspots e registo de avistamentos</string>
+    <string name="obs_card_title">Viste uma ave interessante?</string>
+    <string name="obs_card_desc">Adiciona os dados da espécie e a localização para partilhar com a comunidade.</string>
+    <string name="obs_register_new">Registar Novo Avistamento</string>
+    <string name="obs_map_title">Mapa de Avistamentos</string>
+    <string name="obs_map_preview">Pré-visualização do mapa de avistamentos</string>
+    <string name="dialog_register_title">Registar Avistamento</string>
+    <string name="dialog_register_subtitle">Insere os detalhes do teu avistamento e adiciona uma fotografia.</string>
+    <string name="dialog_add_photo">Adicionar Fotografia</string>
+    <string name="dialog_change_photo">Alterar</string>
+    <string name="dialog_photo_source_title">Selecionar Origem da Foto</string>
+    <string name="dialog_take_photo">Tirar Fotografia (Câmara)</string>
+    <string name="dialog_choose_gallery">Escolher da Galeria</string>
+    <string name="field_name">Nome</string>
+    <string name="field_scientific_name">Nome da Espécie</string>
+    <string name="field_bird_type">Tipo de Ave</string>
+    <string name="field_location">Localização do Avistamento</string>
+    <string name="field_location_placeholder">Ex.: Parque da Cidade, Porto</string>
+    <string name="field_comments">Comentários / Notas</string>
+    <string name="field_comments_placeholder">Adiciona informações sobre o avistamento…</string>
+    <string name="btn_save_record">Guardar Registo</string>
+    <string name="btn_cancel">Cancelar</string>
+
+    <!-- Auth Screens -->
+    <string name="welcome_title">BirdSpotter</string>
+    <string name="welcome_subtitle">Descobre, regista e partilha as tuas observações de aves com a comunidade.</string>
+    <string name="welcome_login">Entrar</string>
+    <string name="welcome_register">Criar Conta</string>
+    <string name="login_title">BirdSpotter - Login</string>
+    <string name="login_email">Email</string>
+    <string name="login_password">Palavra-passe</string>
+    <string name="login_forgot_password">Esqueceu-se da password?</string>
+    <string name="login_no_account">Não tens conta? Criar conta</string>
+    <string name="register_title">BirdSpotter - Registo</string>
+    <string name="register_name">Nome de Utilizador</string>
+    <string name="register_has_account">Já tens conta? Entrar</string>
+    <string name="forgot_password_title">Recuperar Palavra-passe</string>
+    <string name="forgot_password_desc">Introduz o teu email para receberes um link de recuperação.</string>
+    <string name="forgot_password_send">Enviar Email</string>
+    <string name="forgot_password_back">Voltar ao Login</string>
+
+    <!-- Collection Screen -->
+    <string name="collection_title">Coleção de Aves</string>
+    <string name="collection_search_placeholder">Pesquisar por nome ou espécie…</string>
+    <string name="collection_all">Todas</string>
+    <string name="collection_discovered">Encontradas</string>
+    <string name="collection_not_discovered">Não Encontradas</string>
+    <string name="collection_favorites">Favoritas</string>
+    <string name="bird_details_region">Região:</string>
+    <string name="bird_details_type">Tipo:</string>
+    <string name="bird_details_sightings">Avistamentos:</string>
+    <string name="bird_details_description">Descrição</string>
+    <string name="bird_details_close">Fechar</string>
+    <string name="filter_sheet_title">Filtrar por Região e Tipo</string>
+    <string name="filter_region_label">Região</string>
+    <string name="filter_all_regions">Todas as Regiões</string>
+    <string name="filter_type_label">Tipo de Ave</string>
+    <string name="filter_all_types">Todos os Tipos</string>
+    <string name="btn_apply_filters">Aplicar Filtros</string>
+
+    <!-- Profile Screen -->
+    <string name="profile_title">Perfil</string>
+    <string name="profile_my_account">A minha conta</string>
+    <string name="profile_edit">Editar Perfil</string>
+    <string name="profile_map">Mapa dos meus avistamentos</string>
+    <string name="profile_stats">Estatísticas</string>
+    <string name="profile_language">Idioma da Aplicação</string>
+    <string name="profile_logout">Terminar Sessão</string>
+    <string name="profile_delete_account">Eliminar a Minha Conta</string>
+    <string name="dialog_language_title">Escolher Idioma</string>
+    <string name="lang_portuguese">Português 🇵🇹</string>
+    <string name="lang_english">Inglês 🇬🇧</string>
+    <string name="dialog_delete_title">Eliminar Conta</string>
+    <string name="dialog_delete_desc">Tens a certeza que desejas eliminar permanentemente a tua conta? Esta ação não pode ser desfeita.</string>
+    <string name="btn_delete">Eliminar</string>
+    <string name="btn_save">Guardar</string>
+    <string name="btn_back">Voltar</string>
+    <string name="loading">A carregar…</string>
+    <string name="user_default">Utilizador</string>
+    <string name="account_default">Conta BirdSpotter</string>
+    <string name="edit_profile_title">Editar Perfil</string>
+    <string name="label_bio">Biografia / Descrição</string>
+    <string name="change_password_title">Alterar Palavra-passe</string>
+    <string name="new_password">Nova Palavra-passe</string>
+    <string name="map_my_sightings_title">Meu Mapa de Avistamentos</string>
+    <string name="stats_title">Estatísticas de Observador</string>
+    <string name="stats_total_obs">Total de Avistamentos</string>
+    <string name="stats_discovered">Espécies Descobertas</string>
+    <string name="stats_streak">Sequência de Dias</string>
+    <string name="profile_theme">Tema da App</string>
+    <string name="dialog_theme_title">Selecionar Tema</string>
+    <string name="theme_light">Modo Claro</string>
+    <string name="theme_dark">Modo Escuro</string>
+
+    <!-- Social Screen -->
+    <string name="social_feed">Feed</string>
+    <string name="social_friends">Amigos</string>
+    <string name="social_rankings">Rankings</string>
+    <string name="social_feed_empty">Nenhum avistamento recente no feed.</string>
+    <string name="social_add_friend">Adicionar Amigo</string>
+    <string name="social_my_friends">Meus Amigos</string>
+    <string name="social_groups">Grupos</string>
+    <string name="social_create_group">Criar Grupo</string>
+    <string name="social_rankings_title">Classificação Geral</string>
+    <string name="social_rank_position">Posição</string>
+    <string name="feed_general">Geral</string>
+    <string name="feed_region">Região</string>
+    <string name="feed_title_all">Últimos Avistamentos Gerais</string>
+    <string name="feed_title_region">Avistamentos na Região (&lt; 1km)</string>
+    <string name="feed_title_favorites">Avistamentos de Aves Favoritas</string>
+    <string name="feed_empty_all">Ainda não existem avistamentos registados.</string>
+    <string name="feed_empty_region">Nenhum avistamento encontrado perto de ti.</string>
+    <string name="feed_empty_favorites">Nenhum avistamento das tuas aves favoritas.</string>
+    <string name="feed_general_field_record">Registo Geral de Campo</string>
+    <string name="rankings_total_species">Total Espécies</string>
+    <string name="rankings_total_birds">Total Aves</string>
+    <string name="rankings_empty">Nenhum utilizador encontrado no ranking.</string>
+    <string name="species_suffix">espécies</string>
+    <string name="birds_suffix">aves</string>
+    <string name="requests_tab">Pedidos</string>
+    <string name="sent_requests_tab">Enviados</string>
+    <string name="search_friends_placeholder">Pesquisar utilizadores…</string>
+    <string name="search_groups_placeholder">Pesquisar grupos…</string>
+    <string name="no_friends_found">Ainda não tens amigos adicionados.</string>
+    <string name="no_requests_found">Nenhum pedido de amizade pendente.</string>
+    <string name="no_sent_requests_found">Nenhum pedido enviado.</string>
+    <string name="no_groups_found">Ainda não pertences a nenhum grupo.</string>
+    <string name="btn_accept">Aceitar</string>
+    <string name="btn_reject">Rejeitar</string>
+    <string name="btn_cancel_request">Cancelar</string>
+    <string name="group_members_count">membros</string>
+    <string name="btn_leave_group">Sair do Grupo</string>
+    <string name="btn_join_group">Efetuar Pedido</string>
+    <string name="add_friend_btn">Adicionar</string>
+    <string name="social_suggestions_title">Resultados / Sugestões</string>
+    <string name="social_sent">Enviado</string>
+    <string name="social_add">Adicionar</string>
+    <string name="social_my_friends_count">Os meus amigos</string>
+    <string name="social_friend_subtitle_default">Amigo(a)</string>
+    <string name="social_requests_received">Recebidos</string>
+    <string name="social_requests_sent">Enviados</string>
+    <string name="social_no_requests_received">Não há pedidos recebidos pendentes.</string>
+    <string name="social_sent_friend_request">Enviou-te um pedido de amizade</string>
+    <string name="social_no_sent_requests">Não enviaste nenhum pedido pendente.</string>
+    <string name="social_waiting_response">Aguardar resposta…</string>
+    <string name="social_profile_btn">Perfil</string>
+    <string name="social_remove_btn">Remover</string>
+    <string name="social_stats_label">Estatísticas</string>
+    <string name="social_observations_count">Observações</string>
+    <string name="groups_search_placeholder">Pesquisar grupos…</string>
+    <string name="groups_create_title">Criar Novo Grupo</string>
+    <string name="groups_name_label">Nome do Grupo</string>
+    <string name="groups_desc_label">Descrição / Ponto de Encontro</string>
+    <string name="groups_select_friends">Selecionar Amigos:</string>
+    <string name="groups_members_label">Membros</string>
+    <string name="groups_participants_label">Participantes</string>
+    <string name="btn_create">Criar</string>
+    <string name="btn_close">Fechar</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_sync_name">Sincronização de avistamentos</string>
+    <string name="notif_channel_sync_desc">Avisa quando um avistamento é enviado em segundo plano.</string>
+    <string name="notif_channel_weather_name">Meteorologia diária</string>
+    <string name="notif_channel_weather_desc">Avisa todos os dias se vai chover na tua localidade.</string>
+    <string name="notif_sync_title">Avistamento registado</string>
+    <plurals name="notif_sync_text">
+        <item quantity="one">O teu avistamento foi sincronizado em segundo plano.</item>
+        <item quantity="other">%d avistamentos foram sincronizados em segundo plano.</item>
+    </plurals>
+    <string name="notif_rain_title">Meteorologia de hoje · %1$s</string>
+    <string name="notif_rain_yes">Probabilidade de chuva: %1$d%%. Leva um guarda-chuva se fores observar aves!</string>
+    <string name="notif_rain_no">Hoje não deve chover (%1$d%% de probabilidade). Bom dia para observar aves!</string>
+
+    <!-- Share Sighting -->
+    <string name="share_sighting_content_desc">Partilhar avistamento</string>
+    <string name="share_dialog_title">Partilhar com %1$s</string>
+    <string name="share_action_sms">Enviar SMS</string>
+    <string name="share_action_call">Ligar</string>
+    <string name="share_message_with_place">Avistei %1$s em %2$s. Regista os teus avistamentos no BirdSpotter!</string>
+    <string name="share_message_no_place">Avistei %1$s. Regista os teus avistamentos no BirdSpotter!</string>
+    <string name="share_error_no_number">Este contacto não tem número de telefone.</string>
+    <string name="share_error_no_app">Não foi possível abrir a aplicação.</string>
+    <string name="share_sms_sent">Mensagem enviada.</string>
+    <string name="share_sms_failed">Não foi possível enviar a mensagem.</string>
+    <string name="share_sms_permission_denied">Sem permissão para enviar SMS.</string>
+</resources>
